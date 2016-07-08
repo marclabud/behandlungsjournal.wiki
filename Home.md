@@ -1,1 +1,1 @@
-Welcome to the Behandlungsjournal wiki!
+Willkommen im Wiki des Projekts Behandlungsjournal !
