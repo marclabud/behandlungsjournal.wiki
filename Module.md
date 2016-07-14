@@ -1,7 +1,7 @@
 
-|Nr   |Modul| 	Beschreibung|	Mandatory|
-------------------------------------------
-|1   |Basis Security   |Sicherheit und Datenschutz der Lösung |	ja |
+|Nr   |Modul            | Beschreibung                         |Mandatory|
+--------------------------------------------------------------------------
+|1    |Basis Security   |Sicherheit und Datenschutz der Lösung |ja       |
 2	User	Eingabe der User und Rollen. Rollen sind Tierarzt, Tierhalter, TPA, Tierpfleger.	ja
 3	Behandlungsjournal	Behandlungsjournal in verteilten Rollen führen, Informationen sammeln. Der Tierarzt erstellt aufgrund der Diagnose einen Behandlungsplan, der "Tierpfleger" setzt den Behandlungsplan im Behandlungsjournal um.	ja
 4	Benachrichtigungen	Für ausgewählte Ereignisse (z.B. Tier wurde gefüttert) werden Benachrichtigungen erstellt.	ja
