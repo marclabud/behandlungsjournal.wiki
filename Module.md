@@ -8,3 +8,7 @@
 |5	 |Übersichten |	Übersichtslisten von Behandlungsplänen von Tierärzten (Meine Behandlungsjournale). Sortier- und Filterfunktionen.	 |ja |
 |6	 |Rating	 |Die Ausprägungen der Indikatoren können per Rating bewertet werden. Bsp. Wieviel hat das Tier gefressen ? Wie wird die Entwicklung des Körpergewichts beurteilt ? |	Ja |
 |7 |	Test	 |Modul für Unit-Tests mit jasmine. |	ja |
+
+Modul 1: Oauth 2.0 ? Welches Modul für nodejs.
+passportjs
+node-oauth2-server
