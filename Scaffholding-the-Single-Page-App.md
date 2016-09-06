@@ -11,10 +11,10 @@ Yeoman is a generic scaffolding system allowing the creation of any kind of app.
 ##[Angular 2 Generator](http://fountainjs.io/)
 Fountain is a new Yeoman generator allowing the user to choose the most structurant technologies you'll use:
 
-    Web framework
-    Module and dependency management
-    JavaScript version
-    Style (CSS) meta-language
+* Web framework
+* Module and dependency management
+* JavaScript version
+* Style (CSS) meta-language
 
 ```npm install -g yo generator-fountain-webapp```
 
