@@ -22,6 +22,9 @@ Fountain is a new Yeoman generator allowing the user to choose the most structur
 
 ```npm install -g yo generator-fountain-webapp```
 
+Git is needed from project-path in cmdline to install npm-modules.
+@angular was missing ???
+
 # Angular-Cli
 ## [Angular-Cli](https://cli.angular.io/)
 A Command-Line Interface for Angular
