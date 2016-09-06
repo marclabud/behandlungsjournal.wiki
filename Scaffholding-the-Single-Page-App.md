@@ -1,18 +1,28 @@
-# requirements
+# Requirements
 ## Build system with gulp
 ## Frontend Framework Angular 2
 
 # Yoeman-Generator with Fountainjs
 ## [yeoman](http://yeoman.io/)
+Yeoman is a generic scaffolding system allowing the creation of any kind of app.
 
 ```npm install -g yo```
 
 ##[Angular 2 Generator](http://fountainjs.io/)
+Fountain is a new Yeoman generator allowing the user to choose the most structurant technologies you'll use:
+
+    Web framework
+    Module and dependency management
+    JavaScript version
+    Style (CSS) meta-language
+
 ```npm install -g yo generator-fountain-webapp```
 
 # Angular-Cli
 ## [Angular-Cli](https://cli.angular.io/)
 A Command-Line Interface for Angular
-Derived from ember-cli
-New Version changed from brocoli to webpack.
+Derived from ember-cli. Angular-CLI is developed in the context of Angular 2.
+New Version changed from brocoli to webpack and is under construction at the moment.
 Webpack is an Alternative to systemJS.
+
+```npm install -g angular-cli```
