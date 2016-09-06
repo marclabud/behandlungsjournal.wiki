@@ -12,7 +12,7 @@ Yeoman is a generic scaffolding system allowing the creation of any kind of app.
 
 installed is version 1.8.5 of yeoman on 06.09.2016.
 
-##[Angular 2 Generator](http://fountainjs.io/)
+##[Fountainjs Angular 2 Generator](http://fountainjs.io/)
 Fountain is a new Yeoman generator allowing the user to choose the most structurant technologies you'll use:
 
 * Web framework
@@ -24,6 +24,21 @@ Fountain is a new Yeoman generator allowing the user to choose the most structur
 
 Git is needed from project-path in cmdline to install npm-modules.
 @angular is missing ?
+
+```npm run serve```
+
+localhost:3000 Browser-Shows loading...
+
+Console-Error:
+     
+* Failed to load resource: the server responded with a status of 404 (Not Found)
+http://localhost:3000/jspm_packages/system.js
+* Uncaught ReferenceError: SystemJS is not defined
+jspm.browser.js:1 
+* Uncaught ReferenceError: SystemJS is not defined
+jspm.config.js:1     
+* Uncaught ReferenceError: System is not defined
+localhost/:33 
 
 # Angular-Cli
 ## [Angular-Cli](https://cli.angular.io/)
