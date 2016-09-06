@@ -2,7 +2,7 @@
 ## Build system with gulp
 ## Frontend Framework Angular 2
 
-# Yoeman-Generator with Fountainjs
+# Yeoman-Generator with Fountainjs
 ## [yeoman](http://yeoman.io/)
 Yeoman is a generic scaffolding system allowing the creation of any kind of app.
 
