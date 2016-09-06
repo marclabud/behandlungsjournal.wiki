@@ -8,6 +8,8 @@ Yeoman is a generic scaffolding system allowing the creation of any kind of app.
 
 ```npm install -g yo```
 
+installed is version 1.8.5 of yeoman on 06.09.2016.
+
 ##[Angular 2 Generator](http://fountainjs.io/)
 Fountain is a new Yeoman generator allowing the user to choose the most structurant technologies you'll use:
 
