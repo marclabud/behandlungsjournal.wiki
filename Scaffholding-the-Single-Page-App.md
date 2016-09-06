@@ -2,6 +2,7 @@
 ## Build system with gulp
 ## Frontend Framework Angular 2
 actual release is RC6 on 06.09.2106.
+## SASS is the tool of the choice for presentation
 
 # Yeoman-Generator with Fountainjs
 ## [yeoman](http://yeoman.io/)
