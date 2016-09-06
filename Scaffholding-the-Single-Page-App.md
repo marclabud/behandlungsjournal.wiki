@@ -7,5 +7,8 @@
 
 ```npm install -g yo```
 
+##[Angular 2 Generator](http://fountainjs.io/)
+```npm install -g yo generator-fountain-webapp```
+
 # Angular-Cli
 ## [Angular-Cli](https://cli.angular.io/)
