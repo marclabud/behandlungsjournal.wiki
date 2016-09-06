@@ -22,6 +22,16 @@ Fountain is a new Yeoman generator allowing the user to choose the most structur
 
 ```npm install -g yo generator-fountain-webapp```
 
+Generator Konfiguration:
+? Which JavaScript framework do you want? Angular 2
+? Which module management do you want? SystemJS with JSPM
+? Which JS preprocessor do you want? TypeScript
+? Which CSS preprocessor do you want? SASS
+? Which Continuous Integration platform do you want? (Press <space> to select)
+? Do you want a sample app? Ngrx/store TodoMVC
+? Would you like a router? @angular/router
+? May fountainjs.io anonymously report usage statistics to improve the tool over time? Yes
+
 Git is needed from project-path in cmdline to install npm-modules.
 @angular is missing ?
 
