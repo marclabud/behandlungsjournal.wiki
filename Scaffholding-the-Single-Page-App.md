@@ -6,7 +6,8 @@ actual release is RC6 on 06.09.2106.
 
 # Yeoman-Generator with Fountainjs
 ## [yeoman](http://yeoman.io/)
-Yeoman is a generic scaffolding system allowing the creation of any kind of app.
+Yeoman is a generic scaffolding system allowing the creation of any kind of app and uses Node.js.
+
 
 ```npm install -g yo```
 
