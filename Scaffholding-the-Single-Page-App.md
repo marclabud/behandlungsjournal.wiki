@@ -40,7 +40,8 @@ jspm.config.js:1
 * Uncaught ReferenceError: System is not defined
 localhost/:33 
 
-**Installation-Problem with Github-Remote-Repository ?**
+**Maybe it is an Installation-Problem with Github-Remote-Repository ?**
+optional jspmpackages and typings are not installed.
 
 # Angular-Cli
 ## [Angular-Cli](https://cli.angular.io/)
