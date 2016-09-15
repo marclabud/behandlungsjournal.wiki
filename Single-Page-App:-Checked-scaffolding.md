@@ -19,4 +19,8 @@ https://github.com/FountainJS/generator-fountain-angular2
 ? Would you like a router? @angular/router
 ? May fountainjs.io anonymously report usage statistics to improve the tool over time? Yes
 
-What Did i like: gulp tasks in gulp 4.0 simple, fully functional and clear.
+### What Did i like: 
+gulp tasks in gulp 4.0 simple, fully functional and clear.
+directory structure
+### What can be improved:
+angular support is release RC.4 (on 15.09.2016; Angular 2.0.0 is released) 
