@@ -11,7 +11,7 @@ Fountain is a new Yeoman generator allowing the user to choose the most structur
 
 Generator Konfiguration:
 ? Which JavaScript framework do you want? Angular 2
-
+https://github.com/FountainJS/generator-fountain-angular2
 ? Which module management do you want? Webpack
 ? Which JS preprocessor do you want? TypeScript
 ? Which CSS preprocessor do you want? SASS
