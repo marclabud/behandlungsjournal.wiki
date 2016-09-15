@@ -7,6 +7,6 @@ Released version 2.0.0 on 15.09.2016
 [Angular-Cli](https://github.com/angular/angular-cli)
 good collaboration with Angular 2 core team.
 
-## SASS is the tool of the choice for presentation
+## [Sass](http://sass-lang.com) is the tool of the choice for presentation
 
 ## Developed with [node version 6.5](https://nodejs.org/dist/latest-v6.x/docs/api/)
