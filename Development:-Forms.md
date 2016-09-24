@@ -25,7 +25,7 @@ import {FormGroup,FormControl, FormBuilder, Validators} from "@angular/forms";
 
 ````typescript
 export class mycomponent implements OnInit {
-  public LoginForm: FormGroup;
+  public myComponentForm: FormGroup;
 
 ...
 constructor(private _formbuilder: FormBuilder) {
