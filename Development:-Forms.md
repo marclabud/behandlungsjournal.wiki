@@ -21,14 +21,17 @@ import {FormGroup,FormControl, FormBuilder, Validators} from "@angular/forms";
 ```` 
 
 ## conventions
-Use Formbuilder to init Form
+* Use Formbuilder to init Form
 
 ````typescript
+export class mycomponent implements OnInit {
+  public LoginForm: FormGroup;
+
 ...
 constructor(private _formbuilder: FormBuilder) {
 ...
 ngOnInit() {
-    this.LoginForm = this._formbuilder.group({
+    this.myComponentForm = this._formbuilder.group({
 ```` 
 Init Validators in Formbuilder example password is required
 ````typescript
@@ -36,6 +39,5 @@ Init Validators in Formbuilder example password is required
 password: ['',[<any>Validators.required]]
 ...
 ```` 
-All validation is done in Components not in HTML.
-
+* All validation is done in Components not in HTML.
 No required in .html
