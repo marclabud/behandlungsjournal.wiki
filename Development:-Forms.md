@@ -20,7 +20,7 @@ mycomponent.component.ts
 import {FormGroup,FormControl, FormBuilder, Validators} from "@angular/forms";
 ```` 
 
-## conventions
+## Conventions
 * Use Formbuilder to init Form
 
 ````typescript
