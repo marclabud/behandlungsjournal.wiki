@@ -1,4 +1,4 @@
-#Willkommen im Wiki des Projekts Behandlungsjournal !
+#Behandlungsjournal
 
 ##Einleitung
 
