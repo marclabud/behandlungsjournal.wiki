@@ -1,6 +1,6 @@
 # Development
 Application is developed with mean stack
  
-[Restful Api]
+restful api
 
 [lessons learned] (https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned)
