@@ -8,7 +8,7 @@ server: server
 ### client Sources with Angular-Cl
 
 ### server sources with gulp
-gulp uses gulp-typescript > 3 because it supports peer dependency to typescript
+gulp uses gulp-typescript > 3 because it supports peer dependency to typescript. This is a breaking change compared with the versions < 3.
 
 ### typescript 
 same typescript version for client in Angular-Cli and Nodejs-development.
