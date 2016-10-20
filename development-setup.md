@@ -1,5 +1,5 @@
 # development Project Setup
-##  directories
+##  source directories
 client: src
 
 server: server
