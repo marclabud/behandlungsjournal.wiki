@@ -5,7 +5,7 @@ client: src
 server: server
 
 ## build
-### client Sources with Angular-Cl
+### client Sources with [Angular-Cli](https://cli.angular.io/)
 
 ### server sources with gulp
 gulp uses gulp-typescript > 3 because it supports peer dependency to typescript. This is a breaking change compared with the versions < 3.
@@ -18,10 +18,8 @@ tsconfig.json for clientin dir server base.
 
 ## target dir
 client sources: dist/public
-### configuration of angular.cli.json
-````
-property apps: outDir: dist/public
-````
+### configuration of [angular.cli.json](https://github.com/marclabud/behandlungsjournal/wiki/Angular-Cli)
+
 server sources: dist
 
 server.js in dist
