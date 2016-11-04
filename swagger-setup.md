@@ -11,3 +11,14 @@ To generate code use the options in the menu of the live editor:
 
 ##client
  Typescript Angular 2
+
+##local installation of swagger editor (no generation included)
+
+install swagger
+
+    npm install -g swagger
+
+from the terminal call editor with
+
+    swagger project edit
+
