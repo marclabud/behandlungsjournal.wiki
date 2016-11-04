@@ -1,8 +1,10 @@
 # Development
 Application is developed with mean stack
  
-restful api
+##api
 
-[Backend-Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server
+[Swagger-Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
 
-[lessons learned] (https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned)
+[Backend-Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
+
+[lessons learned] (https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned).
