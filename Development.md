@@ -1,5 +1,5 @@
 # Development
-Application is developed with mean stack
+Application is developed with mean stack.
  
 ##api
 
