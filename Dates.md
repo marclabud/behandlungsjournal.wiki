@@ -1,6 +1,6 @@
-# Dates
+# [Dates](https://www.w3.org/TR/NOTE-datetime)
 ## Serverdate
-Datetype is Date. Format is ISO. timezone is UTC
+Datetype is Date. Format is ISO. timezone is UTC.
 Datecreation for mongodb with ISODate in mongo-tools like mongoshell or robomongo.
 
 ## API
