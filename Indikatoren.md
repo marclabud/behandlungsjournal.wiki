@@ -3,7 +3,7 @@
 Indikatoren können kardinal, ordinal oder nominal skaliert sein.
 
 ## [Kardinalskala](https://de.statista.com/statistik/lexikon/definition/72/kardinalskala/)
-Beispiel für ein kardinal skalierten Indikator ist die Körpertemperatur in C
+Beispiel für ein kardinal skalierten Indikator ist die Körpertemperatur in C.
 
 ## [Ordinalskala](https://de.statista.com/statistik/lexikon/definition/99/ordinalskala/)
 Beispiel für einen ordinal skalierten Indikator ist der Allgemeinzustand des Patienten.
