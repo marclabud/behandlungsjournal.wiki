@@ -12,21 +12,31 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 
 # API
-[REST-API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer.
+[REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer.
 
-[Swagger-Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
+[Swagger Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
 
-[Backend-Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
+[Backend Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
 
 [lessons learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned).
 
-# Development Project Setup
-[Development Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
+# Development Setup
+[Development Project Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
 
 [Development: Forms](https://github.com/marclabud/behandlungsjournal/wiki/Development:-Forms)
 
+## Single Page App
+[Single Page App: Preferred setup](https://github.com/marclabud/behandlungsjournal/wiki/Single-Page-App:-Preferred-Setup)
+
+[Single Page App: Checked scaffolding](https://github.com/marclabud/behandlungsjournal/wiki/Single-Page-App:-Checked-scaffolding)
+
+## Backend
 [Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
+
+[MongoDB](https://github.com/marclabud/behandlungsjournal/wiki/Setup:-mongodb-on-mac)
+
 
 # Modules
 [Module overview](https://github.com/marclabud/behandlungsjournal/wiki/Module)
+
 [Module Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/wiki/Modul-Behandlungsjournal)
