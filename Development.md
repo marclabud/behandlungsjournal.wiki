@@ -25,6 +25,8 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Development: Forms](https://github.com/marclabud/behandlungsjournal/wiki/Development:-Forms)
 
+[Swagger setup](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup)
+
 ## Single Page App
 [Single Page App: Preferred setup](https://github.com/marclabud/behandlungsjournal/wiki/Single-Page-App:-Preferred-Setup)
 
