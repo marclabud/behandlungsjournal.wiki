@@ -9,6 +9,8 @@ Das Behandlungsjournal
 - die Erfassung des Allgemeinzustandes des kranken Tieres
 - die Erfassung von Indikatoren für die Bewertung des Therapieverlaufs
 
+![Muster Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/blob/wiki/docs/bhjournal.jpg)
+
 ## Module
 [Modul-Übersicht](https://github.com/marclabud/behandlungsjournal/wiki/Module)
 
