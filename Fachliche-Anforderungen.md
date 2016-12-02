@@ -1,5 +1,9 @@
-## [Module] (https://github.com/marclabud/behandlungsjournal/wiki/Module)
 
-## [Rollen] (https://github.com/marclabud/behandlungsjournal/wiki/Rollen)
+# Module
+[Modul-Übersicht](https://github.com/marclabud/behandlungsjournal/wiki/Module)
 
-## [Indikatoren] (https://github.com/marclabud/behandlungsjournal/wiki/Indikatoren)
+[Modul Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/wiki/Modul-Behandlungsjournal)
+
+# [Rollen] (https://github.com/marclabud/behandlungsjournal/wiki/Rollen)
+
+# [Indikatoren] (https://github.com/marclabud/behandlungsjournal/wiki/Indikatoren)
