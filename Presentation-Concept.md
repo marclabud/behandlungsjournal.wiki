@@ -18,7 +18,8 @@ Component Composition Range Picker (Component Dauer)
 Size of Components is getting smaller over Project Duration.
 
 It is still javascript: 
-If you get long error-messages and you have no clue, check your templates for typos in variable names and syntax.
+
+If you get long error-messages and you have no clue, check your templates for typos in variable names and correct syntax.
 
 ## Tests
 Test Driven Approach needs Mastering of Technology as precondition. 
