@@ -9,6 +9,8 @@ xxx Components, base-services,
 with Jason Web Tokens
 Role Concept
 
+###Responsiveness
+
 
 ###Building Components
 Component Composition Range Picker (Component Dauer, Häufigkeit)
