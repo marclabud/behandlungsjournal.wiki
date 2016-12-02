@@ -11,7 +11,7 @@ testserver is started
     npm run testserver
 
 
-###configuration
+### Configuration
 
 configuration-file: server.conf.ts
 
