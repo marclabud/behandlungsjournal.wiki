@@ -1,5 +1,5 @@
 # REST API Behandlungsjournal
-The [Behandlungsjournal REST API Documentation](https://github.com/marclabud/behandlungsjournal-api-docs) is a standalone online version.
+The [Behandlungsjournal REST API Documentation](https://marclabud.github.io/behandlungsjournal-api-docs) is a standalone online version.
 
 
 ***
