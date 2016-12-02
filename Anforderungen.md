@@ -23,3 +23,7 @@ Das Behandlungsjournal
 * Es werden die aktuellen Browser Chrome und Edge in der Auflösung für Desktop , Tablet und Smartphone unterstützt. Optional wird der Safari für das IPhone 6 unterstützt. CSS-Flexboxes werden im View eingesetzt.
 * Als Framework für die SPA wird Angular 2 verwendet. Der (Daten-)Service greift über eine REST-API auf den Server zu. Die * REST-API wird für das Behandlungsjournal und das User Management verwendet werden.
 * Für die Erstellung der Dev-, Test- und Produkionsversion wird der Taskrunner GULP eingesetzt werden.
+
+## Software-Architektur
+
+![Architektur](https://github.com/marclabud/behandlungsjournal/blob/wiki/docs/architektur.jpg)
