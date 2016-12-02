@@ -1,10 +1,10 @@
-# behandlungsjournal
+# Behandlungsjournal
 
-## patient
+## Patient
 ### @patientlist
 ### @patientdetail
 
-## journal
+## Journal
 Das journal ist die Hauptkomponente des Behandlungsjournals. 
 * Jedes Behandlungsjournal hat ein Beginn-Datum und ein Ende-Datum.
 * Das Beginn- und das Ende-Datum können bearbeitet werden.
@@ -13,11 +13,11 @@ Das journal ist die Hauptkomponente des Behandlungsjournals.
 * Jedes Behandlungsjournal enthält 0 - n Medikamente
 * Jedes Behandlungsjournal enthält 1 - n Indikatoren.
 
-## medikament
+## Medikament
 ### @medikamentlist
 ### @medikamentdetail
 
-## indikator
+## Indikator
 Der Default-Indikator ist der Allgemeinzustand des Patienten.
 ### @indikatorlist
 ### @indikatordetail
