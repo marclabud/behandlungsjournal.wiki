@@ -5,7 +5,7 @@
 Für die möglichst gute Genesung eines kranken Tieres wird durch den Tierarzt nach der Diagnose ein Behandlungsjournal erstellt.<br>
 Das Behandlungsjournal wird vom "Tierpfleger" während der Therapie geführt.Es unterstützt den Tierpfleger bei der Pflege und dokumentiert die Durchführung der Therapie bis zum nächsten Termin mit dem Tierarzt.
 
-Die [fachliche Beschreibung](https://github.com/marclabud/behandlungsjournal/wiki/Fachliche-Anforderungen) ist in deutscher Sprache, die [Entwicklungs-Dokumentation](https://github.com/marclabud/behandlungsjournal/wiki/Development) ist in englischer Sprache geschrieben.
+Die [Anforderungen (fachlich und technisch)](https://github.com/marclabud/behandlungsjournal/wiki/Anforderungen) sind in deutscher Sprache, die [Entwicklungs-Dokumentation](https://github.com/marclabud/behandlungsjournal/wiki/Development) ist in englischer Sprache geschrieben.
 
 ##Introduction
 
