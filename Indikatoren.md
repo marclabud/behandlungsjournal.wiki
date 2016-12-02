@@ -1,4 +1,3 @@
-# Indikatoren
 Über Indikatoren werden Zustände erfasst, um den Status der Therapie beschreiben zu können.
 Indikatoren können kardinal, ordinal oder nominal skaliert sein.
 
