@@ -1,6 +1,6 @@
 # Fachliche Anforderungen
 Für die möglichst gute Genesung eines kranken Tieres wird durch den Tierarzt nach der Diagnose ein Behandlungsjournal erstellt.
-Das Behandlungsjournal wird vom "Tierpfleger" während der Therapie geführt.Es unterstützt den Tierpfleger bei der Pflege und dokumentiert die Durchführung der Therapie bis zum nächsten Termin mit dem Tierarzt.
+Das Behandlungsjournal wird vom "Tierpfleger" während der Therapie geführt. Es unterstützt den Tierpfleger bei der Pflege und dokumentiert die Durchführung der Therapie bis zum nächsten Termin mit dem Tierarzt.
 
 ## Das Behandlungsjournal
 Das Behandlungsjournal
