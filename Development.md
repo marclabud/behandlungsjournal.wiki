@@ -18,6 +18,8 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Backend Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
 
+[Date](https://github.com/marclabud/behandlungsjournal/wiki/Dates) for date handling client and server side
+
 # Development Setup
 [Development Project Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
 
