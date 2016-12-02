@@ -1,4 +1,3 @@
-# Development project setup
 ##  source directories
 client: src
 
