@@ -18,8 +18,6 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Backend Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
 
-[lessons learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned).
-
 # Development Setup
 [Development Project Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
 
@@ -40,3 +38,6 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 [Module overview](https://github.com/marclabud/behandlungsjournal/wiki/Module)
 
 [Module Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/wiki/Modul-Behandlungsjournal)
+
+# Lessons learned
+Following [lessons](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned) we learned
