@@ -27,6 +27,6 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
 
-# Modul
-[Modul overview](https://github.com/marclabud/behandlungsjournal/wiki/Module)
-
+# Modules
+[Module overview](https://github.com/marclabud/behandlungsjournal/wiki/Module)
+[Module Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/wiki/Modul-Behandlungsjournal)
