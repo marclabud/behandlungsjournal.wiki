@@ -11,6 +11,7 @@ Role Concept
 
 ###Responsiveness
 
+###Offline Modus
 
 ###Building Components
 Component Composition Range Picker (Component Dauer, Häufigkeit)
