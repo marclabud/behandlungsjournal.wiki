@@ -27,12 +27,12 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Swagger setup](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup)
 
-## Single Page App
+# Single Page App
 [Single Page App: Preferred setup](https://github.com/marclabud/behandlungsjournal/wiki/Single-Page-App:-Preferred-Setup)
 
 [Single Page App: Checked scaffolding](https://github.com/marclabud/behandlungsjournal/wiki/Single-Page-App:-Checked-scaffolding)
 
-## Backend
+# Backend
 [Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
 
 [MongoDB](https://github.com/marclabud/behandlungsjournal/wiki/Setup:-mongodb-on-mac)
