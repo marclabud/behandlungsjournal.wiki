@@ -1,6 +1,6 @@
 Application is developed with mean stack.
  
-##api
+##API
 
 [Swagger-Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
 
