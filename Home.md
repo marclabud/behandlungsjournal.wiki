@@ -13,3 +13,7 @@ For the best possible recovery of an ill animal the veterinary sets up a therapi
 The "stockman" keeps the therapie journal. It supports the stockman in the care of the animal and documents the therapie of the patient.
 
 The [requirements](https://github.com/marclabud/behandlungsjournal/wiki/Fachliche-Anforderungen) are written in german, the [development-documentation](https://github.com/marclabud/behandlungsjournal/wiki/Development) is englisch.
+
+## Authors
+* [Marc Labud](https://github.com/marclabud)
+* [Michel Rimbeaux](https://github.com/mrimbeau)
