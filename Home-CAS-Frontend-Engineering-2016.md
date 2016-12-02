@@ -1,4 +1,4 @@
-#Behandlungsjournal (CAS Frontend Engineering 2016)
+#Behandlungsjournal
 
 ##Einleitung
 
