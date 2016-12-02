@@ -1,4 +1,4 @@
-## Technology stack
+# Technology stack
 Behandlungsjournal is generated with [angular-cli](https://github.com/angular/angular-cli) version 1.0.0-beta.21.
 
 This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_bundle)):
@@ -11,15 +11,22 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 * [Font Awesome](http://fontawesome.io): icons
 
 
-##API
+# API
+[REST-API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer.
+
 [Swagger-Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
 
 [Backend-Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
 
 [lessons learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned).
 
-## Development Project Setup
-### [Development Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
-### [Development: Forms](https://github.com/marclabud/behandlungsjournal/wiki/Development:-Forms)
-### [Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
-### [Module](https://github.com/marclabud/behandlungsjournal/wiki/Module)
+# Development Project Setup
+[Development Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
+
+[Development: Forms](https://github.com/marclabud/behandlungsjournal/wiki/Development:-Forms)
+
+[Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
+
+# Modul
+[Modul overview](https://github.com/marclabud/behandlungsjournal/wiki/Module)
+
