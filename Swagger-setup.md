@@ -1,4 +1,4 @@
-# swagger development setup
+# swagger development
 ##webstorm
 Install [swagger-plugin](https://plugins.jetbrains.com/plugin/8347) by sebastian monte.
 
