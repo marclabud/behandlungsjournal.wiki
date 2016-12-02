@@ -12,11 +12,11 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 
 # API
-[REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer.
+[REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer
 
-[Swagger Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation.
+[Swagger Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation
 
-[Backend Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server.
+[Backend Mock](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server) with swagger-server
 
 [Date](https://github.com/marclabud/behandlungsjournal/wiki/Dates) for date handling client and server side
 
