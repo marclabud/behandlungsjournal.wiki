@@ -15,6 +15,10 @@ Role Concept
 
 ###Building Components
 Component Composition Range Picker (Component Dauer, Häufigkeit)
+Communication between Components:
+- Parent/Child: @Input
+- Child/Parent: @Output
+- Any/Any: Observable (MessageService)
 
 ###Open Api Interface with Swagger
 
