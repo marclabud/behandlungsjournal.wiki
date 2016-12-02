@@ -6,10 +6,12 @@
 xxx Components, base-services, 
 
 ###Security
-Security with Jason Web Tokens
+with Jason Web Tokens
+Role Concept
+
 
 ###Building Components
-Component Composition Range Picker (Component Dauer)
+Component Composition Range Picker (Component Dauer, Häufigkeit)
 
 ###Open Api Interface with Swagger
 
