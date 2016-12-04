@@ -1,3 +1,37 @@
+Thema vorstellen                      1 min
+Einführnug Behandlungsjournal Marc
+
+Besonders gut gelöst                  3 min
+
+Mean-stack     Michel
+open-api swagger Marc
+component interaction message Michel
+service any to any Marc
+Ansatz offline modus Michel
+Security Rollenkonzept  Michel JsonWebToken Marc
+
+Anders machen   Marc                        1 min
+
+Frameworks nach Release 2.0 einsetzen
+Sehr viel Forschungszeit bei Wechsel der RC.x version.
+
+Lernprojekt für Angular 2 So Ok.
+Für produktive Fragestellung auch andere Lösungen in Abhängigkeit von der Problemstellung prüfen
+
+gelernt Michel                                  1 min
+uebing im fehlersuchen in angular 2.
+build testing im aktuellen javastack
+unit test mit angular testbed
+Testserver
+ 
+kleine demo                             3 min
+rollenkonzept userliste   1min Michel
+1-2 Patientenprozess zeigen 1min Marc
+cache über local-storage zeigen. 1min Michel
+
+How it feels to learn javascript today in den Abspan.Bild und link.
+
+To Do Michel fragen dauer
 ##Project Features:
 
 ###Mean-Stack
@@ -6,7 +40,7 @@
 xxx Components, base-services, 
 
 ###Security
-with Jason Web Tokens
+with Jason Web Tokens 
 Role Concept
 
 ###Responsiveness
