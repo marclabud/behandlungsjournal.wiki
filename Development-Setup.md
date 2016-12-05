@@ -1,12 +1,13 @@
 # Source directories
 client: src
-
 server: server
 
 # Build
-## Client Sources with [Angular-Cli](https://cli.angular.io/)
+## Client build
+the project is build by **ng build** with [Angular-Cli](https://cli.angular.io/)
 
-## Server sources with gulp
+## Server build
+the server is build by **gulp**
 gulp uses gulp-typescript > 3 because it supports peer dependency to typescript. This is a breaking change compared with the versions < 3.
 
 ## Typescript 
