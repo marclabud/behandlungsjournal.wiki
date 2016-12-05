@@ -36,3 +36,5 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 [Backend: Swagger server](https://github.com/marclabud/behandlungsjournal/wiki/Mock-Backend:-Swagger-server)
 
 [MongoDB](https://github.com/marclabud/behandlungsjournal/wiki/Setup:-mongodb-on-mac)
+
+# [Build](https://github.com/marclabud/behandlungsjournal/wiki/Build)
