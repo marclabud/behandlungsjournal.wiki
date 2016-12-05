@@ -37,4 +37,4 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [MongoDB](https://github.com/marclabud/behandlungsjournal/wiki/Setup:-mongodb-on-mac)
 
-# [Build](https://github.com/marclabud/behandlungsjournal/wiki/Build)
+# [Testing](https://github.com/marclabud/behandlungsjournal/wiki/Testing)
