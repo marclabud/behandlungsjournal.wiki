@@ -11,7 +11,7 @@ Das Behandlungsjournal
 - die Erfassung des Allgemeinzustandes des kranken Tieres
 - die Erfassung von Indikatoren für die Bewertung des Therapieverlaufs
 
-![Muster Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/blob/wiki/docs/bhjournal.jpg)
+![Muster Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/blob/master/docs/docs/bhjournal.jpg)
 
 ## Module
 [Modul-Übersicht](https://github.com/marclabud/behandlungsjournal/wiki/Module)
@@ -30,4 +30,4 @@ Das Behandlungsjournal
 
 ## Software-Architektur
 
-![Architektur](https://github.com/marclabud/behandlungsjournal/blob/wiki/docs/architektur.jpg)
+![Architektur](https://github.com/marclabud/behandlungsjournal/blob/master/docs/architektur.jpg)
