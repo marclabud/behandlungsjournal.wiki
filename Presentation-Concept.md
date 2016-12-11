@@ -1,22 +1,80 @@
-Thema vorstellen                      1 min
-Einführnug Behandlungsjournal Marc
+##Thema vorstellen                      1 min
+Einführung Behandlungsjournal Marc
 
-Besonders gut gelöst                  3 min
+https://github.com/marclabud/behandlungsjournal/wiki
 
-Mean-stack     Michel
-open-api swagger Marc
-component interaction message Michel
-service any to any Marc
-Ansatz offline modus Michel
-Security Rollenkonzept  Michel JsonWebToken Marc
+Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
 
-Anders machen   Marc                        1 min
+Tierarzeimittelverordnung
+https://www.admin.ch/opc/de/classified-compilation/20030705/index.html
 
-Frameworks nach Release 2.0 einsetzen
-Sehr viel Forschungszeit bei Wechsel der RC.x version.
 
-Lernprojekt für Angular 2 So Ok.
-Für produktive Fragestellung auch andere Lösungen in Abhängigkeit von der Problemstellung prüfen
+
+
+##Besonders gut gelöst                  3 min
+
+###Mean-stack     Michel 30 sek
+
+###open-api swagger Marc 30 sek
+
+Open API Initiative (OAI) bietet eine programmiersprachen 
+unabhängige Spezifikation und ein Framework für die Beschreibung von Web-API's an.
+
+Editor mit swagger.yaml für Projekt anzeigen
+
+https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup
+
+Online-Doku vom Projekt anzeigen
+
+https://marclabud.github.io/behandlungsjournal-api-docs/
+
+Testserver:
+https://github.com/BigstickCarpet/swagger-server
+
+Weiterführende Links
+https://www.openapis.org/
+
+http://swagger.io/introducing-the-open-api-initiative/
+
+###component interaction message Michel
+
+###service any to any Marc 30 sek
+
+Einstiegsbeispiel angular.io
+
+https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service
+
+Einsatz in der Patientenkomponente zum Senden und Abonieren des ausgewählten Patienten.
+
+Ansatz offline modus Michel 3o sek
+
+Security Rollenkonzept  Michel 30 sek
+
+JsonWebToken Marc  30 sek
+
+https://jwt.io/
+
+##Anders machen   Marc                        1 min
+
+###Frameworks nach Release 2.0 einsetzen
+Viel Forschungszeit bei Wechsel der RC.x version.
+
+###Lernprojekt für Angular 2: So ok.
+Für produktive Fragestellung auch andere Lösungen in Abhängigkeit von der Problemstellung prüfen.
+Komponenten-Umfeld noch im Entstehen...
+
+"Wenn ich hämmern kann, sehen alle Probleme wie ein Nagel aus." 
+
+###OpenSource:
+
+Entscheidung für Componenten erfordert Wissen über den Context (Framework und Technologie).
+Funktionsweise ist im sourcecode offengelegt.
+Mit Einstiegswissen in den Context ist das Analysen und das Bewerten der Componente zeitaufwendig.
+
+Beispiel Angular 2 Datepicker.
+
+https://github.com/marclabud/behandlungsjournal/wiki/Dates
+
 
 gelernt Michel                                  1 min
 uebing im fehlersuchen in angular 2.
@@ -30,6 +88,8 @@ rollenkonzept userliste   1min Michel
 cache über local-storage zeigen. 1min Michel
 
 How it feels to learn javascript today in den Abspan.Bild und link.
+
+https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.gql7fg860
 
 To Do Michel fragen dauer
 ##Project Features:
