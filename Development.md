@@ -20,6 +20,9 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 
 [Date](https://github.com/marclabud/behandlungsjournal/wiki/Dates) for date handling client and server side
 
+# Design
+[Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline and Component communication
+
 # Development Setup
 [Development Project Setup](https://github.com/marclabud/behandlungsjournal/wiki/Development-Setup)
 
