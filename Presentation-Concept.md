@@ -14,6 +14,7 @@ https://www.admin.ch/opc/de/classified-compilation/20030705/index.html
 ##Besonders gut gelöst                  3 min
 
 ###Mean-stack     Michel 30 sek
+https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack
 
 ###open-api swagger Marc 30 sek
 
@@ -36,7 +37,8 @@ https://www.openapis.org/
 
 http://swagger.io/introducing-the-open-api-initiative/
 
-###component interaction message Michel
+### Design Offline, Component Communication and Component Composition Michel 1 min
+https://github.com/marclabud/behandlungsjournal/wiki/Design
 
 ###service any to any Marc 30 sek
 
@@ -46,9 +48,7 @@ https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidire
 
 Einsatz in der Patientenkomponente zum Senden und Abonieren des ausgewählten Patienten.
 
-Ansatz offline modus Michel 3o sek
-
-Security Rollenkonzept  Michel 30 sek
+### Rollenkonzept  Michel 30 sek
 
 JsonWebToken Marc  30 sek
 
