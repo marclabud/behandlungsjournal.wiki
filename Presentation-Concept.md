@@ -49,9 +49,10 @@ https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidire
 Einsatz in der Patientenkomponente zum Senden und Abonieren des ausgewählten Patienten.
 
 ### Rollenkonzept  Michel 30 sek
+https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization
 
-JsonWebToken Marc  30 sek
-
+### JsonWebToken Marc  30 sek
+https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication
 https://jwt.io/
 
 ##Anders machen   Marc                        1 min
