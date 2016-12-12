@@ -30,10 +30,10 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 * [Component Communication bidirectional](https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service)
 
 ## Authentication (Marc 30 sek)
-[Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) used JsonWebToken 
+[Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) mit JsonWebToken 
 
 ## Authorization (Michel 30 sek)
-[Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization) using RBAC
+[Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization) mit RBAC
 
 ### Weiterführende Links
 * [JsonWebToken](https://jwt.io/)
