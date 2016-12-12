@@ -1,5 +1,5 @@
-# Thema Einführung (1 min)
-* [Einführung](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal Marc
+# Thema Einführung (Marc 1 min)
+* [Einführung](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal
 * Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
 [Tierarzeimittelverordnung](https://www.admin.ch/opc/de/classified-compilation/20030705/index.html)
 
@@ -21,7 +21,7 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 * http://swagger.io/introducing-the-open-api-initiative/
 * [Testserver](https://github.com/BigstickCarpet/swagger-server)
 
-## Design Michel (1 min)
+## Design (Michel 1 min)
 [Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline und Component Interaction
 
 ### Weiterführende Links
