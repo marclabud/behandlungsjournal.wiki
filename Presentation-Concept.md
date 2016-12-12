@@ -1,17 +1,16 @@
 # Thema Einführung (1 min)
-[Einführung](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal Marc
-
-Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
+* [Einführung](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal Marc
+* Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
 [Tierarzeimittelverordnung](https://www.admin.ch/opc/de/classified-compilation/20030705/index.html)
 
 ***
 
 # Besonders gut gelöst (3 min)
 
-## Mean-stack     Michel (30 sek)
-[Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack)
+## Mean-stack (Michel 30 sek)
+[Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) als Technology stack
 
-## open-api swagger Marc (30 sek)
+## open-api swagger (Marc 30 sek)
 Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifikation und ein Framework für die Beschreibung von Web-API's an.
 
 * [Editor mit swagger.yaml](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup) für Projekt anzeigen
@@ -72,6 +71,7 @@ Viel Forschungszeit bei Wechsel der RC.x version.
 * Unit test mit Angular Testbed
 
 #[How it feels to learn javascript today](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.gql7fg860)
+
 
 
 
