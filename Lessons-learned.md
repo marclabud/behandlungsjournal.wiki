@@ -11,4 +11,3 @@
 # Tests
 * Test Driven Approach needs Mastering of Technology as precondition. 
 * If you are learning a framework like angular with complex Testbed setup and only a few examples, you won't do it.
-
