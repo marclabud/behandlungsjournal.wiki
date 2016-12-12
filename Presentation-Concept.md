@@ -1,5 +1,5 @@
-# Thema Einführung (Marc 1 min)
-* [Einführung](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal
+# Introduction (Marc 1 min)
+* [Introduction](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal
 * Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
 [Tierarzeimittelverordnung](https://www.admin.ch/opc/de/classified-compilation/20030705/index.html)
 
@@ -16,26 +16,26 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 * [Editor mit swagger.yaml](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup) für Projekt anzeigen
 * [Online-Doku](https://marclabud.github.io/behandlungsjournal-api-docs) vom Projekt anzeigen
 
-### Weiterführende Links
+### Further Links
 * https://www.openapis.org/
 * http://swagger.io/introducing-the-open-api-initiative/
 * [Testserver](https://github.com/BigstickCarpet/swagger-server)
 
 ## Design (Michel 1 min)
-[Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline und Component Interaction
+[Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline and Component Interaction
 
-### Weiterführende Links
-* Einstiegsbeispiel angular.io
+### Further Links
+* Tutorial angular.io
 * [Component Interaction](https://angular.io/docs/ts/latest/cookbook/component-communication.html#)
 * [Component Communication bidirectional](https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service)
 
 ## Authentication (Marc 30 sek)
-[Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) mit JsonWebToken 
+[Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) with JsonWebToken 
 
 ## Authorization (Michel 30 sek)
-[Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization) mit RBAC
+[Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization) with RBAC
 
-### Weiterführende Links
+### Further Links
 * [JsonWebToken](https://jwt.io/)
 * [Role Based Access Control](https://www.npmjs.com/package/rbac-a) library
 
@@ -48,8 +48,8 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 ***
 
 # [Lesson learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned)
-* Was würden anders machen
-* Was haben wir gelernt
+* What we would change in the next project
+* What we have learned
 
 # [How it feels to learn javascript today](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.gql7fg860)
 
