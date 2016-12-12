@@ -1,6 +1,6 @@
 # Offline Design
 For offline and performance purpose we choosed the following design.
-![](https://github.com/marclabud/behandlungsjournal/blob/master/docs/Offline%20design.jpg)
+![](https://github.com/marclabud/behandlungsjournal/blob/master/docs/design.jpg)
 
 
 
