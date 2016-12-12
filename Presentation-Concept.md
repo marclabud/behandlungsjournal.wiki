@@ -47,28 +47,9 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 
 ***
 
-# Anders machen   (Marc 1 min)
-## Frameworks nach Release 2.0 einsetzen
-Viel Forschungszeit bei Wechsel der RC.x version.
-
-## Lernprojekt für Angular 2: So ok.
-* Für produktive Fragestellung auch andere Lösungen in Abhängigkeit von der Problemstellung prüfen.
-* Komponenten-Umfeld noch im Entstehen...
-
-"Wenn ich hämmern kann, sehen alle Probleme wie ein Nagel aus." 
-
-## OpenSource:
-* Entscheidung für Componenten erfordert Wissen über den Context (Framework und Technologie).
-* Funktionsweise ist im sourcecode offengelegt.
-* Mit Einstiegswissen in den Context ist das Analysen und das Bewerten der Componente zeitaufwendig.
-* Beispiel Angular 2 [Datepicker](https://github.com/marclabud/behandlungsjournal/wiki/Dates)
-
-***
-
-# Lesson learned (Michel 1 min)
-* Übung im Fehlersuchen in Angular 2.
-* Server testing im aktuellen javastack
-* Unit test mit Angular Testbed
+# [Lesson learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned)
+* Was würden anders machen
+* Was haben wir gelernt
 
 # [How it feels to learn javascript today](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.gql7fg860)
 
