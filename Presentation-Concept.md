@@ -5,7 +5,7 @@
 
 ***
 
-# Awesome features (3 min)
+# <g-emoji alias="sunglasses" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f60e.png" ios-version="6.0">😎</g-emoji>Awesome features (3 min)
 
 ## Mean-stack (Michel 30 sek)
 [Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) as technology stack
