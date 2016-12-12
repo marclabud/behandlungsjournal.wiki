@@ -1,6 +1,6 @@
 # Introduction (Marc 1 min)
 * [Introduction](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal
-* Vom geforderten Dokument aus der Tierarzeimittelverordnung zur online-Lösung.
+* From paper based on Tierarzeimittelverordnung in Switzerland to online-solution.
 [Tierarzeimittelverordnung](https://www.admin.ch/opc/de/classified-compilation/20030705/index.html)
 
 ***
@@ -8,13 +8,13 @@
 # Besonders gut gelöst (3 min)
 
 ## Mean-stack (Michel 30 sek)
-[Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) als Technology stack
+[Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) as technology stack
 
 ## open-api swagger (Marc 30 sek)
-Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifikation und ein Framework für die Beschreibung von Web-API's an.
+Open API Initiative (OAI) has a programming language independent specification and framework for the  documentation of Web-API's.
 
-* [Editor mit swagger.yaml](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup) für Projekt anzeigen
-* [Online-Doku](https://marclabud.github.io/behandlungsjournal-api-docs) vom Projekt anzeigen
+* [Editor mit swagger.yaml](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup) for project
+* [Online-Doku](https://marclabud.github.io/behandlungsjournal-api-docs) for project
 
 ### Further Links
 * https://www.openapis.org/
@@ -42,8 +42,8 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 ***
 
 # Demo (3min)
-* Rollenkonzept (Michel 1 min)
-* Patientenprozess (Marc 2 min)
+* role-concept (Michel 1 min)
+* patient-process (Marc 2 min)
 
 ***
 
