@@ -42,8 +42,8 @@ Open API Initiative (OAI) bietet eine programmiersprachen unabhängige Spezifika
 ***
 
 # Demo (3min)
-## Rollenkonzept (Michel 1 min)
-## Patientenprozess (Marc 2 min)
+* Rollenkonzept (Michel 1 min)
+* Patientenprozess (Marc 2 min)
 
 ***
 
