@@ -5,7 +5,7 @@
 
 ***
 
-# Besonders gut gelöst (3 min)
+# Awesome features (3 min)
 
 ## Mean-stack (Michel 30 sek)
 [Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) as technology stack
