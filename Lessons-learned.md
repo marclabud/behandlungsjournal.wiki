@@ -24,7 +24,6 @@ Viel Forschungszeit bei Wechsel der RC.x version.
 * Angular 2 is no silver bullet, check other frameworks like aurelia, ember, meteor depending on the requirements of your project.
 
 # Tests
-* Server testing in the current javastack
-* Unit test with Angular Testbed
+* client Unit test with Angular Testbed
 * Test Driven Approach needs Mastering of Technology as precondition. 
 * If you are learning a framework like angular with complex Testbed setup and only a few examples, you won't do it.
