@@ -21,7 +21,7 @@ Viel Forschungszeit bei Wechsel der RC.x version.
 # Angular 2
 * Exercise in troubleshooting in Angular 2.
 * Cool framework for complex webapplications, ut hard to learn: you can't google yet to find solutions for issues
-* Angular 2 is no silver bullet, check other frameworks like durandel, ember, meteor depending on the requirements of your project.
+* Angular 2 is no silver bullet, check other frameworks like aurelia, ember, meteor depending on the requirements of your project.
 
 # Tests
 * Server testing in the current javastack
