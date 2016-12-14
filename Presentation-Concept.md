@@ -25,9 +25,9 @@ Open API Initiative (OAI) has a programming language independent specification a
 [Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline and Component Interaction
 
 ### Further Links
-* Tutorial angular.io
-* [Component Interaction](https://angular.io/docs/ts/latest/cookbook/component-communication.html#)
-* [Component Communication bidirectional](https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service)
+* [Tutorial angular.io](https://angular.io/docs/ts/latest/tutorial/)
+* Angular 2 [Component Interaction](https://angular.io/docs/ts/latest/cookbook/component-communication.html#)
+* Angular 2 [Component Communication bidirectional](https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service)
 
 ## Authentication (Marc 30 sek)
 [Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) with JsonWebToken 
