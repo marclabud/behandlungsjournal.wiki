@@ -12,6 +12,10 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 * We analyzed our app with https://www.google.com/webmasters/tools/home
 * We added keywords in Meta tag of index.html
 
+# User Experience
+* Fluides and responsive Design by Flex and bootstrap
+* Providing a [*Get Started*](http://behandlungsjournal.sloppy.zone/getstarted) site
+
 # Distributed Webpage by Docker
 [Distributed webpage](http://behandlungsjournal.sloppy.zone) by Docker on http://behandlungsjournal.sloppy.zone
 
@@ -32,7 +36,4 @@ Our app has been tested also with different browsers and devices:
 * **Browser**: Chrome, Firefox, Safari and IE (always latest version). With IE Edge we had sometimes problems on localhost (assumption: CORS) but on http://behandlungsjournal.sloppy.zone it runs just fine.
 * **Virtual devices**: tablet and smart phone
 * **Real devices** tested on http://behandlungsjournal.sloppy.zone: Samung Galaxy S7 (Android 6.0.1), Ipad, Iphone xxx 
-
-
-
 
