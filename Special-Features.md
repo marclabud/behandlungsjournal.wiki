@@ -12,6 +12,9 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 * We analyzed our app with https://www.google.com/webmasters/tools/home
 * We added keywords in Meta tag of index.html
 
+## Distributed Webpage by Docker
+[Distributed webpage](http://behandlungsjournal.sloppy.zone) by Docker on http://behandlungsjournal.sloppy.zone
+
 ## Swagger API
 * [REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer
 * [Swagger Ui](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-Ui) for online documentation
@@ -22,6 +25,12 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 * [RBAC](https://www.npmjs.com/package/rbac-a) for Role Based Access Control
 
 ## Test data loader
-We implemented a [generic test data loader](https://github.com/marclabud/behandlungsjournal/blob/master/server/test/testdata.loader.ts) to reload test data from cratch
+* We implemented a [generic test data loader](https://github.com/marclabud/behandlungsjournal/blob/master/server/test/testdata.loader.ts) to reload test data from cratch
+* Our app has been tested as follows:
+   * Browser: Chrome, Firefox, Safari and IE (always latest version)
+   * Virtual devices: tablet and smart phone
+   * Real devices:  IPDA
+
+
 
 
