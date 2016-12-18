@@ -14,6 +14,8 @@ The "stockman" keeps the therapie journal. It supports the stockman in the care 
 
 The [requirements](https://github.com/marclabud/behandlungsjournal/wiki/Anforderungen) are written in german, the [development documentation](https://github.com/marclabud/behandlungsjournal/wiki/Development) is englisch.
 
+## Special Features
+We implemented some [special features](https://github.com/marclabud/behandlungsjournal/wiki/Special-Features)
 
 ## Lessons learned
 Following [lessons](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned) we learned
