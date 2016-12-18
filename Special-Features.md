@@ -4,7 +4,7 @@
 # Offline mode
 [Offline mode](https://github.com/marclabud/behandlungsjournal/wiki/Design) by offline design
 
-# Web Content Accessibility Guidelines (WCAG) 2.0
+# Web Content Accessibility Guidelines
 We implemented all Forms aligning to the Web Content Accessibility Guidelines  (WCAG) 2.0
 * [Example: bhjournal-detail](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/bhjournal/bhjournal-detail/bhjournal-detail.component.html)
 
