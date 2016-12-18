@@ -26,11 +26,11 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 
 ## Test data loader
 * We implemented a [generic test data loader](https://github.com/marclabud/behandlungsjournal/blob/master/server/test/testdata.loader.ts) to reload test data from cratch
-* Our app has been tested as follows:
-   * Browser: Chrome, Firefox, Safari and IE (always latest version). With IE Edge we had sometimes problems on localhost (assumption: CORS) but on http://behandlungsjournal.sloppy.zone
- it runs just fine.
-   * Virtual devices: tablet and smart phone
-   * Real devices tested on http://behandlungsjournal.sloppy.zone: Samung Galaxy S7 (Android 6.0.1), Ipad, Iphone xxx 
+
+Our app has been tested also with different browsers and devices:
+* Browser: Chrome, Firefox, Safari and IE (always latest version). With IE Edge we had sometimes problems on localhost (assumption: CORS) but on http://behandlungsjournal.sloppy.zone it runs just fine.
+* Virtual devices: tablet and smart phone
+* Real devices tested on http://behandlungsjournal.sloppy.zone: Samung Galaxy S7 (Android 6.0.1), Ipad, Iphone xxx 
 
 
 
