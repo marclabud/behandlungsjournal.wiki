@@ -1,4 +1,4 @@
-# Introduction (Marc)
+# Introduction
 * [Introduction](https://github.com/marclabud/behandlungsjournal/wiki) Behandlungsjournal
 * From paper based on Tierarzeimittelverordnung in Switzerland to online-solution.
 [Tierarzeimittelverordnung](https://www.admin.ch/opc/de/classified-compilation/20030705/index.html)
@@ -7,10 +7,10 @@
 
 # <g-emoji alias="sunglasses" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f60e.png" ios-version="6.0">😎</g-emoji>Awesome features
 
-## Mean-stack (Michel)
+## Mean-stack
 [Mean stack](https://github.com/marclabud/behandlungsjournal/wiki/Development#Technology%20stack) as technology stack
 
-## open-api swagger (Marc)
+## open-api swagger
 Open API Initiative (OAI) has a programming language independent specification and framework for the  documentation of Web-API's.
 
 * [Editor mit swagger.yaml](https://github.com/marclabud/behandlungsjournal/wiki/Swagger-setup) for project
@@ -21,7 +21,7 @@ Open API Initiative (OAI) has a programming language independent specification a
 * http://swagger.io/introducing-the-open-api-initiative/
 * [Testserver](https://github.com/BigstickCarpet/swagger-server)
 
-## Design (Michel)
+## Design
 [Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline and Component Interaction
 
 ### Further Links
@@ -29,10 +29,10 @@ Open API Initiative (OAI) has a programming language independent specification a
 * Angular 2 [Component Interaction](https://angular.io/docs/ts/latest/cookbook/component-communication.html#)
 * Angular 2 [Component Communication bidirectional](https://angular.io/docs/ts/latest/cookbook/component-communication.html#!#bidirectional-service)
 
-## Authentication (Marc)
+## Authentication
 [Authentication](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authentication) with JsonWebToken 
 
-## Authorization (Michel)
+## Authorization
 [Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security#Authorization) with RBAC
 
 ### Further Links
@@ -42,8 +42,8 @@ Open API Initiative (OAI) has a programming language independent specification a
 ***
 
 # Demo
-* role-concept (Michel)
-* patient-process (Marc)
+* Role concept
+* Patient process
 
 ***
 
