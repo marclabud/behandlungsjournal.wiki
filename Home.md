@@ -21,7 +21,7 @@ We implemented some [special features](https://github.com/marclabud/behandlungsj
 Following [lessons](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned) we learned
 
 ## Appendix
-[Lernkarten Prüfungsfragen](https://card2brain.ch/folder/cas_frontend_engineering_2016)
+[Learning cards](https://card2brain.ch/folder/cas_frontend_engineering_2016)
 
 ## Authors
 * [Marc Labud](https://github.com/marclabud)
