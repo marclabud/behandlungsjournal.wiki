@@ -44,7 +44,7 @@ Open API Initiative (OAI) has a programming language independent specification a
 ***
 
 # Demo: 
-[Behandlungsjournal Live] (http://behandlungsjournal.sloppy.zone/getstarted)
+Experience our solution: [Behandlungsjournal Live] (http://behandlungsjournal.sloppy.zone/getstarted)
 
 ***
 
