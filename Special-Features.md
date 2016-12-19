@@ -12,11 +12,11 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 * We analyzed our app with https://www.google.com/webmasters/tools/home
 * We added keywords in Meta tag of index.html
 
-# User Experience
+# User Experience (UX)
 * Fluides and responsive Design by Flex and bootstrap
 * Providing a [*Get Started*](http://behandlungsjournal.sloppy.zone/getstarted) site
 
-# Documented Useability Test
+# Documented Usability Test
 * [Useability Test](https://github.com/marclabud/behandlungsjournal/wiki/UX-Test) with 3 Testpersons
 
 # Distributed Webpage by Docker
