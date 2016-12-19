@@ -10,7 +10,13 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 * [Bootstrap](https://v4-alpha.getbootstrap.com/getting-started/introduction/): layout and styles
 * [Font Awesome](http://fontawesome.io): icons
 
-# [Wireframes](https://github.com/marclabud/behandlungsjournal/wiki/Wireframes)
+# Wireframes
+At the beginning of the project we designed some raw [wireframes](https://github.com/marclabud/behandlungsjournal/wiki/Wireframes)
+
+# Features
+Divers [advanced Angular 2 features](https://github.com/marclabud/behandlungsjournal/wiki/Angular-Features) we used
+
+Also some [special features](https://github.com/marclabud/behandlungsjournal/wiki/Special-Features) we implemented
 
 # API
 [REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer
