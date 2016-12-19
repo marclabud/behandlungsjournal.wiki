@@ -3,8 +3,10 @@
 ## Nested Components in [Feature Dauer] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/component/dauer)
 Feature Dauer uses the components
 
-import {BhjDatepickerComponent} from '../bhj-datepicker/bhj-datepicker.component';
-import {Ng2DatetimePickerModule} from '../datetime-picker/NG2DatetimePicker.module';
+import {**BhjDatepickerComponent**} from '../bhj-datepicker/bhj-datepicker.component';
+
+import {**Ng2DatetimePickerModule**} from '../datetime-picker/NG2DatetimePicker.module';
+
 
 It os possible with nested Components to change the Datepicker-Component without changing the used Dauer Component.
 
