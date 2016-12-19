@@ -43,11 +43,17 @@ Open API Initiative (OAI) has a programming language independent specification a
 
 ***
 
-# Demo
-* Role concept
-* Patient process
+# Demo: 
+[Behandlungsjournal Live] (http://behandlungsjournal.sloppy.zone/get_started)
 
 ***
+
+# Docker
+Multi-Container Docker Application for MongoDB und NodeJS: 
+[docker-compose.yml](https://github.com/marclabud/behandlungsjournal/blob/master/docker-compose.yml)
+
+Further links:
+(https://docs.docker.com/compose/overview/)
 
 # [Lesson learned](https://github.com/marclabud/behandlungsjournal/wiki/Lessons-learned)
 * What we would change in the next project
