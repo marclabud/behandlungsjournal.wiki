@@ -16,6 +16,9 @@ We implemented all Forms aligning to the Web Content Accessibility Guidelines  (
 * Fluides and responsive Design by Flex and bootstrap
 * Providing a [*Get Started*](http://behandlungsjournal.sloppy.zone/getstarted) site
 
+# Dokumented Useability Test
+* [Useability Test](https://github.com/marclabud/behandlungsjournal/wiki/UX-Test)) with 3 Testpersons
+
 # Distributed Webpage by Docker
 [Distributed webpage](http://behandlungsjournal.sloppy.zone) by Docker on http://behandlungsjournal.sloppy.zone
 
