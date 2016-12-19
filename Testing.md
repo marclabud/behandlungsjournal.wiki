@@ -11,5 +11,8 @@ We implemented a [generic test data loader](https://github.com/marclabud/behandl
 Our app has been tested also with different browsers and devices:
 * **Browser**: Chrome, Firefox, Safari and IE (always latest version). With IE Edge we had sometimes problems on localhost (assumption: CORS) but on http://behandlungsjournal.sloppy.zone it runs just fine.
 * **Virtual devices**: tablet and smart phone
-* **Real devices** tested on http://behandlungsjournal.sloppy.zone: Samung Galaxy S7 (Android 6.0.1), Ipad, Iphone xxx 
+* **Real devices** tested on http://behandlungsjournal.sloppy.zone: Samung Galaxy S7 (Android 6.0.1), Ipad, Iphone xxx
+
+# [UX Test](https://github.com/marclabud/behandlungsjournal/wiki/UX-Test)
+
 
