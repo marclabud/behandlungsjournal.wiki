@@ -11,14 +11,10 @@ It os possible with nested Components to change the Datepicker-Component without
 Best Styling Strategie for nested Components has to be found. Best-Practice is simple base Styling in Component.
 
 
-##Routing with combined Guard and Auth Service to protect the components
+##Routing with combined [Guard Service] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/guard) and [Auth Service](https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/auth)
+ to protect the components
 
-[Guard Service] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/guard)
-
-JWT based [Auth Service](https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/auth)
-
-All components are protected when called by url (bookmarking).
-
+All components are protected when called by url (bookmarking), Auth Service is JW-Token based.
 
 ##Feature Moduls with @NgModule
 [Feature Medikament] (https://github.com/marclabud/behandlungsjournal/blob/master/src/app/medicament/medicament.module.ts)
