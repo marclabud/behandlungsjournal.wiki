@@ -30,7 +30,7 @@ Also some [special features](https://github.com/marclabud/behandlungsjournal/wik
 [RBAC](https://www.npmjs.com/package/rbac-a) for Role Based Access Control
 
 # Design
-[Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline and Component communication
+[Design](https://github.com/marclabud/behandlungsjournal/wiki/Design) for Offline mode, Performance optimization and Component interaction
 
 # Security
 [Authentication and Authorization](https://github.com/marclabud/behandlungsjournal/wiki/Security) process
