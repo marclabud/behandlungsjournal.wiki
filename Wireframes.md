@@ -1,0 +1,1 @@
+[Behandlungsjournal Main Page] (https://github.com/marclabud/behandlungsjournal/blob/wiki/docs/wireframe/Tablet%20Behandlungsjournal.png)
