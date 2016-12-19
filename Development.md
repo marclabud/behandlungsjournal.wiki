@@ -10,7 +10,7 @@ This project uses the [MEAN stack](https://en.wikipedia.org/wiki/MEAN_(software_
 * [Bootstrap](https://v4-alpha.getbootstrap.com/getting-started/introduction/): layout and styles
 * [Font Awesome](http://fontawesome.io): icons
 
-# Wireframes
+# [Wireframes](https://github.com/marclabud/behandlungsjournal/wiki/Wireframes)
 
 # API
 [REST API](https://github.com/marclabud/behandlungsjournal/wiki/REST-API) for service layer
