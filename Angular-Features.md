@@ -14,7 +14,6 @@ Best Styling Strategie for nested Components has to be found. Best-Practice is s
 
 
 ##Routing with combined [Guard Service] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/guard) and [Auth Service](https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/service/auth)
- to protect the components
 
 All components are protected when called by url (bookmarking), Auth Service is JW-Token based.
 
@@ -34,4 +33,4 @@ Run with ng test
 Parent to child and child to Parent in [Feature Dauer] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/shared/component/dauer)
 
 Any to Any Communication with Services in [Patient-Menü] (https://github.com/marclabud/behandlungsjournal/tree/master/src/app/patient) as Observable and
-[Behandlungsjournal]((https://github.com/marclabud/behandlungsjournal/tree/master/src/app/bhjournal/bhjournal-view) as Observer
+[Behandlungsjournal](https://github.com/marclabud/behandlungsjournal/tree/master/src/app/bhjournal/bhjournal-view) as Observer
