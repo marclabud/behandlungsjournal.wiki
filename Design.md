@@ -4,7 +4,7 @@ For offline and performance purpose we choosed the following design.
 
 A generic [ServiceBase](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/shared/service.base.ts) class uses a [Cache](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/shared/cache.ts) which reads data from localStorage. For each REST read request the ServiceBase takes first a lookup in the Cache and if data doesn't exist it's loading data from mongo database and saving data into Cache. Each Business service (e.g. [PatientenService](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/patient/service/patient.service.ts)) is extending the ServiceBase.
 
-For Component interaction we implemented a generic [MessageService](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/shared/service/message/message.service.ts) to which each Component is subscribed.
+For Component interaction we implemented a generic [MessageService](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/shared/service/message/message.service.ts) to which the most Components (e.g. [PatientenDetailComponent](https://github.com/marclabud/behandlungsjournal/blob/master/src/app/patient/patient-detail/patient-detail.component.ts)) are subscribed.
 
 # Component Communication
 The communication between components are implemented as following:
